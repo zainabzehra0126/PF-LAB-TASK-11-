@@ -19,6 +19,18 @@ struct Employee emp[MAX];
 int count = 0;
 int cd, cm, cy;
 
+int calcExp(int d, int m, int y);
+void addEmployee();
+void showAll() ;
+void salaryStats();
+void appraisal();
+void searchDept();
+void searchDes();
+void searchExp();
+void promotion();
+
+
+
 int calcExp(int d, int m, int y) {
     int exp = cy - y;
     if (m > cm || (m == cm && d > cd)) exp--;
@@ -96,6 +108,7 @@ void searchDes() {
             printf("%s (%d)\n", emp[i].name, emp[i].id);
 }
 
+
 void searchExp() {
     int ex, i;
     printf("Minimum experience: "); scanf("%d", &ex);
@@ -131,4 +144,5 @@ int main() {
     }
     return 0;
 }
+
 
